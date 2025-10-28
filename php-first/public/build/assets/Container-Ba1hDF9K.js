@@ -1,0 +1,1 @@
+import{_ as e}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{d as s,s as t,o as r}from"./app-CX8etsUI.js";const n={},a={class:"max-w-7xl mx-auto sm:px-6 lg:px-8"};function c(o,_){return r(),s("div",a,[t(o.$slots,"default")])}const d=e(n,[["render",c]]);export{d as C};
